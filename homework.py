@@ -123,7 +123,7 @@ def check_response(response: dict) -> list:
     """
     if not isinstance(response, dict):
         raise TypeError(
-            f'Ответ API должен быть словарём, получен {type(response).__name__}'
+            f'API должен быть словарём, получен {type(response).__name__}'
         )
 
     if 'homeworks' not in response:
